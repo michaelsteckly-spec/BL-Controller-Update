@@ -1,0 +1,23 @@
+{
+  "product": "barnlogic-feed-controller",
+  "channel": "stable",
+  "controller": {
+    "version": "1.0.19-controller-scale-rearm-history-start",
+    "size": 1510048,
+    "sha256": "bf6a815497e8844a7ecde439afc3a5a168c57db4bef4169b2b922537f089496f",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/FeedController_1.0.19-controller-scale-rearm-history-start.bin"
+  },
+  "filesystem": {
+    "version": "1.0.15-web-scale-rearm",
+    "size": 166476,
+    "sha256": "f9dcbed39cae512a29926b9d91855447685e261cc8766ccce80e4bffc9832cbc",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/index_1.0.15-web-scale-rearm.html",
+    "path": "/index.html"
+  },
+  "hmi": {
+    "version": "1.0.21-hmi-history-delay",
+    "size": 806608,
+    "sha256": "bbd41f5fd0e83be457ad212a340aa2f6a110952108994ad7a9a188be8c9ed10e",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/FeedControllerHMI_1.0.21-hmi-history-delay.bin"
+  }
+}
