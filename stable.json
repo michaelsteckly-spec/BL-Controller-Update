@@ -1,0 +1,23 @@
+{
+  "product": "barnlogic-feed-controller",
+  "channel": "stable",
+  "controller": {
+    "version": "1.0.27-controller-relay-wifi-recovery",
+    "size": 1538848,
+    "sha256": "555fe668237fca7880f92cb373f9abe5bbae1f5d51e99c1f7eb06d276a484d42",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/FeedController_1.0.27-controller-relay-wifi-recovery.bin"
+  },
+  "filesystem": {
+    "version": "1.0.19-web-relay-wifi-recovery",
+    "size": 169768,
+    "sha256": "7427c4a63fb0edbd358e4bdac1db341b7064c9d93410e89c2cfd796ff8ccd929",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/index_1.0.19-web-relay-wifi-recovery.html",
+    "path": "/index.html"
+  },
+  "hmi": {
+    "version": "1.0.28-hmi-psram-xip",
+    "size": 920496,
+    "sha256": "942d69bc8221ef076e192d26354b184db566169956e2ef53a5fe81acb387ff16",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/FeedControllerHMI_1.0.28-hmi-psram-xip.bin"
+  }
+}
