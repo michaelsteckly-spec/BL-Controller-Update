@@ -1,0 +1,23 @@
+{
+  "product": "barnlogic-feed-controller",
+  "channel": "stable",
+  "controller": {
+    "version": "1.0.29-controller-esp-now-only",
+    "size": 1539520,
+    "sha256": "89e81093426357d4d30ceef221b3f7a3af0ce544cfd42bef34d15137d6c4e3bb",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/FeedController_1.0.29-controller-esp-now-only.bin"
+  },
+  "filesystem": {
+    "version": "1.0.21-web-esp-now-only",
+    "size": 170669,
+    "sha256": "fc095c1e2ca7f341c97e4d8e828d31c6ef1cee242a5e5604cd160d7fe441c5ea",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/index_1.0.21-web-esp-now-only.html",
+    "path": "/index.html"
+  },
+  "hmi": {
+    "version": "1.0.28-hmi-psram-xip",
+    "size": 920496,
+    "sha256": "942d69bc8221ef076e192d26354b184db566169956e2ef53a5fe81acb387ff16",
+    "url": "https://raw.githubusercontent.com/michaelsteckly-spec/BL-Controller-Update/main/FeedControllerHMI_1.0.28-hmi-psram-xip.bin"
+  }
+}
